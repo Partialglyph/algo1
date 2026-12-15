@@ -1,73 +1,139 @@
 {
-  "generated_at": "2026-12-14T00:00:00Z",
-  "scrape_date": "2026-12-14",
+  "generated_at": "2026-12-15T00:00:00Z",
+  "scrape_date": "2026-12-15",
   "summary": {
-    "macro_rising": 15,
-    "macro_fading": 4,
+    "macro_rising": 10,
+    "macro_fading": 10,
     "saturated_niches": 0,
-    "material_rising": 5
+    "material_rising": 2
   },
   "macro_trends": [
     {
-      "keyword": "crop",
+      "keyword": "halter",
       "flag": "Rising",
-      "trend_pct": 18.6,
-      "sentiment_score": 1.0,
-      "composite_score": 18.6,
-      "today_count": 230,
-      "avg_7d": 194.0,
+      "trend_pct": 400.0,
+      "sentiment_score": 0.04,
+      "composite_score": 16.0,
+      "today_count": 9,
+      "avg_7d": 1.8,
       "sparkline": [
-        82,
-        251,
-        274,
-        247,
-        232,
-        241,
-        244
+        17,
+        12,
+        11,
+        9,
+        11,
+        10,
+        18
       ],
       "source_breakdown": {
-        "retail": 4,
-        "media": 226
+        "retail": 9,
+        "media": 0
+      }
+    },
+    {
+      "keyword": "midi",
+      "flag": "Rising",
+      "trend_pct": 156.8,
+      "sentiment_score": 0.084,
+      "composite_score": 13.17,
+      "today_count": 19,
+      "avg_7d": 7.4,
+      "sparkline": [
+        12,
+        3,
+        9,
+        9,
+        9,
+        13,
+        19
+      ],
+      "source_breakdown": {
+        "retail": 19,
+        "media": 0
       }
     },
     {
       "keyword": "mini",
       "flag": "Rising",
-      "trend_pct": 30.9,
-      "sentiment_score": 0.422,
-      "composite_score": 13.04,
-      "today_count": 97,
-      "avg_7d": 74.1,
+      "trend_pct": 17.9,
+      "sentiment_score": 0.436,
+      "composite_score": 7.8,
+      "today_count": 99,
+      "avg_7d": 84.0,
       "sparkline": [
-        29,
         107,
         92,
         93,
         94,
         97,
-        100
+        100,
+        102
       ],
       "source_breakdown": {
-        "retail": 13,
+        "retail": 15,
         "media": 84
+      }
+    },
+    {
+      "keyword": "crop",
+      "flag": "Staple",
+      "trend_pct": 5.1,
+      "sentiment_score": 1.0,
+      "composite_score": 5.1,
+      "today_count": 227,
+      "avg_7d": 216.0,
+      "sparkline": [
+        251,
+        274,
+        247,
+        232,
+        241,
+        244,
+        241
+      ],
+      "source_breakdown": {
+        "retail": 1,
+        "media": 226
+      }
+    },
+    {
+      "keyword": "bomber",
+      "flag": "Rising",
+      "trend_pct": 125.0,
+      "sentiment_score": 0.04,
+      "composite_score": 5.0,
+      "today_count": 9,
+      "avg_7d": 4.0,
+      "sparkline": [
+        0,
+        2,
+        2,
+        7,
+        6,
+        6,
+        9
+      ],
+      "source_breakdown": {
+        "retail": 9,
+        "media": 0
       }
     },
     {
       "keyword": "maxi",
       "flag": "Rising",
-      "trend_pct": 50.4,
-      "sentiment_score": 0.087,
-      "composite_score": 4.38,
+      "trend_pct": 37.0,
+      "sentiment_score": 0.088,
+      "composite_score": 3.26,
       "today_count": 20,
-      "avg_7d": 13.3,
+      "avg_7d": 14.6,
       "sparkline": [
-        16,
         11,
         10,
         21,
         41,
         33,
-        26
+        26,
+        24
       ],
       "source_breakdown": {
         "retail": 15,
@@ -75,65 +141,43 @@
       }
     },
     {
-      "keyword": "micro",
+      "keyword": "vest",
       "flag": "Rising",
-      "trend_pct": 50.7,
-      "sentiment_score": 0.048,
-      "composite_score": 2.43,
-      "today_count": 11,
-      "avg_7d": 7.3,
+      "trend_pct": 40.0,
+      "sentiment_score": 0.062,
+      "composite_score": 2.48,
+      "today_count": 14,
+      "avg_7d": 10.0,
       "sparkline": [
-        2,
-        9,
-        14,
-        9,
-        9,
-        14,
-        11
-      ],
-      "source_breakdown": {
-        "retail": 0,
-        "media": 11
-      }
-    },
-    {
-      "keyword": "bomber",
-      "flag": "Rising",
-      "trend_pct": 76.5,
-      "sentiment_score": 0.026,
-      "composite_score": 1.99,
-      "today_count": 6,
-      "avg_7d": 3.4,
-      "sparkline": [
-        0,
-        0,
-        2,
-        2,
+        31,
+        33,
+        25,
         7,
-        6,
-        6
+        13,
+        13,
+        28
       ],
       "source_breakdown": {
-        "retail": 6,
-        "media": 0
+        "retail": 9,
+        "media": 5
       }
     },
     {
       "keyword": "cardigan",
       "flag": "Staple",
-      "trend_pct": 15.0,
-      "sentiment_score": 0.1,
-      "composite_score": 1.5,
+      "trend_pct": 11.7,
+      "sentiment_score": 0.101,
+      "composite_score": 1.18,
       "today_count": 23,
-      "avg_7d": 20.0,
+      "avg_7d": 20.6,
       "sparkline": [
-        46,
         46,
         43,
         61,
         37,
         51,
-        43
+        43,
+        46
       ],
       "source_breakdown": {
         "retail": 18,
@@ -141,151 +185,151 @@
       }
     },
     {
-      "keyword": "platform",
-      "flag": "Rising",
-      "trend_pct": 37.3,
-      "sentiment_score": 0.03,
-      "composite_score": 1.12,
-      "today_count": 7,
-      "avg_7d": 5.1,
-      "sparkline": [
-        3,
-        6,
-        6,
-        6,
-        6,
-        6,
-        7
-      ],
-      "source_breakdown": {
-        "retail": 0,
-        "media": 7
-      }
-    },
-    {
       "keyword": "stripe",
-      "flag": "Rising",
-      "trend_pct": 16.7,
-      "sentiment_score": 0.061,
-      "composite_score": 1.02,
-      "today_count": 14,
-      "avg_7d": 12.0,
+      "flag": "Fading",
+      "trend_pct": -29.1,
+      "sentiment_score": 0.04,
+      "composite_score": 1.16,
+      "today_count": 9,
+      "avg_7d": 12.7,
       "sparkline": [
-        12,
         15,
         27,
         32,
         8,
         17,
-        22
+        22,
+        15
       ],
       "source_breakdown": {
-        "retail": 6,
+        "retail": 1,
         "media": 8
-      }
-    },
-    {
-      "keyword": "gorpcore",
-      "flag": "Rising",
-      "trend_pct": 100.0,
-      "sentiment_score": 0.009,
-      "composite_score": 0.9,
-      "today_count": 2,
-      "avg_7d": 0.0,
-      "sparkline": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2
-      ],
-      "source_breakdown": {
-        "retail": 0,
-        "media": 2
-      }
-    },
-    {
-      "keyword": "blazer",
-      "flag": "Rising",
-      "trend_pct": 38.9,
-      "sentiment_score": 0.022,
-      "composite_score": 0.86,
-      "today_count": 5,
-      "avg_7d": 3.6,
-      "sparkline": [
-        5,
-        14,
-        20,
-        5,
-        10,
-        9,
-        6
-      ],
-      "source_breakdown": {
-        "retail": 4,
-        "media": 1
       }
     },
     {
       "keyword": "fringe",
       "flag": "Rising",
-      "trend_pct": 50.0,
-      "sentiment_score": 0.013,
-      "composite_score": 0.65,
-      "today_count": 3,
-      "avg_7d": 2.0,
+      "trend_pct": 60.0,
+      "sentiment_score": 0.018,
+      "composite_score": 1.08,
+      "today_count": 4,
+      "avg_7d": 2.5,
       "sparkline": [
-        1,
         2,
         1,
         4,
         1,
         4,
-        4
+        4,
+        5
       ],
       "source_breakdown": {
-        "retail": 3,
+        "retail": 4,
         "media": 0
       }
     },
     {
-      "keyword": "vest",
-      "flag": "Staple",
-      "trend_pct": 11.1,
-      "sentiment_score": 0.048,
-      "composite_score": 0.53,
-      "today_count": 11,
-      "avg_7d": 9.9,
+      "keyword": "floral",
+      "flag": "Rising",
+      "trend_pct": 35.1,
+      "sentiment_score": 0.022,
+      "composite_score": 0.77,
+      "today_count": 5,
+      "avg_7d": 3.7,
       "sparkline": [
+        11,
+        8,
+        22,
         18,
-        31,
-        33,
-        25,
-        7,
-        13,
-        13
+        11,
+        11,
+        5
       ],
       "source_breakdown": {
-        "retail": 6,
-        "media": 5
+        "retail": 2,
+        "media": 3
+      }
+    },
+    {
+      "keyword": "oversized",
+      "flag": "Fading",
+      "trend_pct": -25.9,
+      "sentiment_score": 0.026,
+      "composite_score": 0.67,
+      "today_count": 6,
+      "avg_7d": 8.1,
+      "sparkline": [
+        13,
+        12,
+        12,
+        8,
+        13,
+        13,
+        10
+      ],
+      "source_breakdown": {
+        "retail": 2,
+        "media": 4
+      }
+    },
+    {
+      "keyword": "sequin",
+      "flag": "Fading",
+      "trend_pct": -54.5,
+      "sentiment_score": 0.009,
+      "composite_score": 0.49,
+      "today_count": 2,
+      "avg_7d": 4.4,
+      "sparkline": [
+        10,
+        6,
+        5,
+        1,
+        6,
+        4,
+        2
+      ],
+      "source_breakdown": {
+        "retail": 2,
+        "media": 0
+      }
+    },
+    {
+      "keyword": "wide leg",
+      "flag": "Rising",
+      "trend_pct": 25.0,
+      "sentiment_score": 0.018,
+      "composite_score": 0.45,
+      "today_count": 4,
+      "avg_7d": 3.2,
+      "sparkline": [
+        17,
+        15,
+        20,
+        18,
+        14,
+        9,
+        22
+      ],
+      "source_breakdown": {
+        "retail": 4,
+        "media": 0
       }
     },
     {
       "keyword": "minimalist",
-      "flag": "Rising",
-      "trend_pct": 22.0,
+      "flag": "Staple",
+      "trend_pct": 13.6,
       "sentiment_score": 0.022,
-      "composite_score": 0.48,
+      "composite_score": 0.3,
       "today_count": 5,
-      "avg_7d": 4.1,
+      "avg_7d": 4.4,
       "sparkline": [
-        1,
         5,
         5,
         5,
         8,
+        5,
         5,
         5
       ],
@@ -295,85 +339,107 @@
       }
     },
     {
-      "keyword": "retro",
-      "flag": "Rising",
-      "trend_pct": 17.6,
+      "keyword": "loungewear",
+      "flag": "Staple",
+      "trend_pct": 11.1,
       "sentiment_score": 0.026,
-      "composite_score": 0.46,
+      "composite_score": 0.29,
       "today_count": 6,
-      "avg_7d": 5.1,
+      "avg_7d": 5.4,
       "sparkline": [
-        31,
-        34,
-        35,
-        30,
-        12,
-        9,
-        19
+        11,
+        11,
+        11,
+        6,
+        11,
+        11,
+        11
       ],
       "source_breakdown": {
-        "retail": 0,
-        "media": 6
+        "retail": 5,
+        "media": 1
       }
     },
     {
-      "keyword": "patchwork",
-      "flag": "Rising",
-      "trend_pct": 21.2,
-      "sentiment_score": 0.017,
-      "composite_score": 0.36,
-      "today_count": 4,
+      "keyword": "loafer",
+      "flag": "Fading",
+      "trend_pct": -69.7,
+      "sentiment_score": 0.004,
+      "composite_score": 0.28,
+      "today_count": 1,
       "avg_7d": 3.3,
       "sparkline": [
-        21,
-        16,
-        16,
-        20,
-        13,
-        21,
-        20
+        5,
+        1,
+        3,
+        0,
+        1,
+        1,
+        1
       ],
       "source_breakdown": {
-        "retail": 4,
+        "retail": 1,
         "media": 0
       }
     },
     {
-      "keyword": "midi",
-      "flag": "Staple",
-      "trend_pct": -11.4,
-      "sentiment_score": 0.03,
-      "composite_score": 0.34,
-      "today_count": 7,
-      "avg_7d": 7.9,
+      "keyword": "blazer",
+      "flag": "Fading",
+      "trend_pct": -18.9,
+      "sentiment_score": 0.013,
+      "composite_score": 0.25,
+      "today_count": 3,
+      "avg_7d": 3.7,
       "sparkline": [
-        18,
-        12,
-        3,
+        14,
+        20,
+        5,
+        10,
         9,
-        9,
-        9,
-        13
+        6,
+        7
       ],
       "source_breakdown": {
-        "retail": 7,
+        "retail": 2,
+        "media": 1
+      }
+    },
+    {
+      "keyword": "ruched",
+      "flag": "Fading",
+      "trend_pct": -54.5,
+      "sentiment_score": 0.004,
+      "composite_score": 0.22,
+      "today_count": 1,
+      "avg_7d": 2.2,
+      "sparkline": [
+        4,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "source_breakdown": {
+        "retail": 1,
         "media": 0
       }
     },
     {
       "keyword": "streetwear",
       "flag": "Rising",
-      "trend_pct": 25.0,
+      "trend_pct": 15.4,
       "sentiment_score": 0.013,
-      "composite_score": 0.33,
+      "composite_score": 0.2,
       "today_count": 3,
-      "avg_7d": 2.4,
+      "avg_7d": 2.6,
       "sparkline": [
-        2,
         3,
         3,
         3,
         1,
+        3,
         3,
         3
       ],
@@ -383,64 +449,64 @@
       }
     },
     {
-      "keyword": "loafer",
+      "keyword": "gorpcore",
       "flag": "Fading",
-      "trend_pct": -73.7,
+      "trend_pct": -50.0,
       "sentiment_score": 0.004,
-      "composite_score": 0.29,
+      "composite_score": 0.2,
       "today_count": 1,
-      "avg_7d": 3.8,
+      "avg_7d": 2.0,
       "sparkline": [
-        9,
-        5,
-        1,
-        3,
         0,
-        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "source_breakdown": {
+        "retail": 0,
+        "media": 1
+      }
+    },
+    {
+      "keyword": "straight leg",
+      "flag": "Fading",
+      "trend_pct": -50.0,
+      "sentiment_score": 0.004,
+      "composite_score": 0.2,
+      "today_count": 1,
+      "avg_7d": 2.0,
+      "sparkline": [
+        0,
+        12,
+        10,
+        7,
+        2,
+        2,
         1
       ],
       "source_breakdown": {
         "retail": 1,
-        "media": 0
-      }
-    },
-    {
-      "keyword": "workwear",
-      "flag": "Rising",
-      "trend_pct": 20.0,
-      "sentiment_score": 0.013,
-      "composite_score": 0.26,
-      "today_count": 3,
-      "avg_7d": 2.5,
-      "sparkline": [
-        6,
-        2,
-        3,
-        3,
-        4,
-        3,
-        3
-      ],
-      "source_breakdown": {
-        "retail": 3,
         "media": 0
       }
     },
     {
       "keyword": "cargo",
       "flag": "Fading",
-      "trend_pct": -64.3,
+      "trend_pct": -50.0,
       "sentiment_score": 0.004,
-      "composite_score": 0.26,
+      "composite_score": 0.2,
       "today_count": 1,
-      "avg_7d": 2.8,
+      "avg_7d": 2.0,
       "sparkline": [
-        2,
         3,
         2,
         0,
         0,
         0,
+        1,
         1
       ],
       "source_breakdown": {
@@ -449,51 +515,29 @@
       }
     },
     {
-      "keyword": "sequin",
+      "keyword": "micro",
       "flag": "Staple",
-      "trend_pct": -13.0,
-      "sentiment_score": 0.017,
-      "composite_score": 0.22,
-      "today_count": 4,
-      "avg_7d": 4.6,
+      "trend_pct": 4.7,
+      "sentiment_score": 0.04,
+      "composite_score": 0.19,
+      "today_count": 9,
+      "avg_7d": 8.6,
       "sparkline": [
-        7,
-        10,
-        6,
-        5,
-        1,
-        6,
-        4
+        9,
+        14,
+        9,
+        9,
+        14,
+        11,
+        9
       ],
       "source_breakdown": {
-        "retail": 4,
-        "media": 0
+        "retail": 0,
+        "media": 9
       }
     },
     {
       "keyword": "maximalist",
-      "flag": "Fading",
-      "trend_pct": -16.7,
-      "sentiment_score": 0.013,
-      "composite_score": 0.22,
-      "today_count": 3,
-      "avg_7d": 3.6,
-      "sparkline": [
-        0,
-        3,
-        4,
-        3,
-        4,
-        4,
-        3
-      ],
-      "source_breakdown": {
-        "retail": 0,
-        "media": 3
-      }
-    },
-    {
-      "keyword": "floral",
       "flag": "Staple",
       "trend_pct": -14.3,
       "sentiment_score": 0.013,
@@ -501,13 +545,13 @@
       "today_count": 3,
       "avg_7d": 3.5,
       "sparkline": [
-        8,
-        11,
-        8,
-        22,
-        18,
-        11,
-        11
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        3
       ],
       "source_breakdown": {
         "retail": 0,
@@ -515,51 +559,7 @@
       }
     },
     {
-      "keyword": "oversized",
-      "flag": "Staple",
-      "trend_pct": 4.7,
-      "sentiment_score": 0.039,
-      "composite_score": 0.18,
-      "today_count": 9,
-      "avg_7d": 8.6,
-      "sparkline": [
-        14,
-        13,
-        12,
-        12,
-        8,
-        13,
-        13
-      ],
-      "source_breakdown": {
-        "retail": 5,
-        "media": 4
-      }
-    },
-    {
-      "keyword": "loungewear",
-      "flag": "Staple",
-      "trend_pct": 7.1,
-      "sentiment_score": 0.026,
-      "composite_score": 0.18,
-      "today_count": 6,
-      "avg_7d": 5.6,
-      "sparkline": [
-        12,
-        11,
-        11,
-        11,
-        6,
-        11,
-        11
-      ],
-      "source_breakdown": {
-        "retail": 5,
-        "media": 1
-      }
-    },
-    {
-      "keyword": "halter",
+      "keyword": "asymmetric",
       "flag": "Fading",
       "trend_pct": -44.4,
       "sentiment_score": 0.004,
@@ -567,13 +567,13 @@
       "today_count": 1,
       "avg_7d": 1.8,
       "sparkline": [
-        12,
-        17,
-        12,
-        11,
-        9,
-        11,
-        10
+        5,
+        5,
+        10,
+        7,
+        8,
+        4,
+        2
       ],
       "source_breakdown": {
         "retail": 1,
@@ -581,65 +581,65 @@
       }
     },
     {
-      "keyword": "trench coat",
+      "keyword": "retro",
       "flag": "Staple",
-      "trend_pct": 11.1,
-      "sentiment_score": 0.009,
-      "composite_score": 0.1,
-      "today_count": 2,
-      "avg_7d": 1.8,
+      "trend_pct": 5.3,
+      "sentiment_score": 0.026,
+      "composite_score": 0.14,
+      "today_count": 6,
+      "avg_7d": 5.7,
       "sparkline": [
-        8,
-        3,
+        34,
+        35,
+        30,
+        12,
+        9,
+        19,
+        36
+      ],
+      "source_breakdown": {
+        "retail": 0,
+        "media": 6
+      }
+    },
+    {
+      "keyword": "platform",
+      "flag": "Staple",
+      "trend_pct": 5.3,
+      "sentiment_score": 0.026,
+      "composite_score": 0.14,
+      "today_count": 6,
+      "avg_7d": 5.7,
+      "sparkline": [
         6,
         6,
-        3,
         6,
+        6,
+        6,
+        7,
         6
       ],
       "source_breakdown": {
         "retail": 0,
-        "media": 2
+        "media": 6
       }
     },
     {
-      "keyword": "metallic",
+      "keyword": "workwear",
       "flag": "Staple",
-      "trend_pct": 5.3,
-      "sentiment_score": 0.017,
-      "composite_score": 0.09,
-      "today_count": 4,
-      "avg_7d": 3.8,
-      "sparkline": [
-        0,
-        4,
-        4,
-        4,
-        5,
-        4,
-        4
-      ],
-      "source_breakdown": {
-        "retail": 0,
-        "media": 4
-      }
-    },
-    {
-      "keyword": "wide leg",
-      "flag": "Staple",
-      "trend_pct": 7.1,
+      "trend_pct": 11.1,
       "sentiment_score": 0.013,
-      "composite_score": 0.09,
+      "composite_score": 0.14,
       "today_count": 3,
-      "avg_7d": 2.8,
+      "avg_7d": 2.7,
       "sparkline": [
-        14,
-        17,
-        15,
-        20,
-        18,
-        14,
-        9
+        2,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3
       ],
       "source_breakdown": {
         "retail": 3,
@@ -650,15 +650,15 @@
       "keyword": "western",
       "flag": "Staple",
       "trend_pct": -2.8,
-      "sentiment_score": 0.03,
-      "composite_score": 0.08,
+      "sentiment_score": 0.031,
+      "composite_score": 0.09,
       "today_count": 7,
       "avg_7d": 7.2,
       "sparkline": [
-        0,
         8,
         7,
         11,
+        7,
         7,
         7,
         7
@@ -669,15 +669,59 @@
       }
     },
     {
+      "keyword": "metallic",
+      "flag": "Staple",
+      "trend_pct": -4.8,
+      "sentiment_score": 0.018,
+      "composite_score": 0.09,
+      "today_count": 4,
+      "avg_7d": 4.2,
+      "sparkline": [
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4
+      ],
+      "source_breakdown": {
+        "retail": 0,
+        "media": 4
+      }
+    },
+    {
+      "keyword": "trench coat",
+      "flag": "Staple",
+      "trend_pct": 5.3,
+      "sentiment_score": 0.009,
+      "composite_score": 0.05,
+      "today_count": 2,
+      "avg_7d": 1.9,
+      "sparkline": [
+        3,
+        6,
+        6,
+        3,
+        6,
+        6,
+        6
+      ],
+      "source_breakdown": {
+        "retail": 0,
+        "media": 2
+      }
+    },
+    {
       "keyword": "crochet",
       "flag": "Staple",
       "trend_pct": 0.0,
-      "sentiment_score": 0.039,
+      "sentiment_score": 0.04,
       "composite_score": 0.0,
       "today_count": 9,
       "avg_7d": 9.0,
       "sparkline": [
-        0,
+        9,
         9,
         9,
         9,
@@ -694,12 +738,12 @@
       "keyword": "mary jane",
       "flag": "Staple",
       "trend_pct": 0.0,
-      "sentiment_score": 0.017,
+      "sentiment_score": 0.018,
       "composite_score": 0.0,
       "today_count": 4,
       "avg_7d": 4.0,
       "sparkline": [
-        0,
+        4,
         4,
         4,
         4,
@@ -721,7 +765,7 @@
       "today_count": 3,
       "avg_7d": 3.0,
       "sparkline": [
-        0,
+        3,
         3,
         3,
         3,
@@ -743,7 +787,7 @@
       "today_count": 2,
       "avg_7d": 2.0,
       "sparkline": [
-        0,
+        2,
         2,
         2,
         2,
@@ -757,7 +801,7 @@
       }
     },
     {
-      "keyword": "straight leg",
+      "keyword": "slim fit",
       "flag": "Staple",
       "trend_pct": 0.0,
       "sentiment_score": 0.009,
@@ -765,13 +809,13 @@
       "today_count": 2,
       "avg_7d": 2.0,
       "sparkline": [
-        10,
-        0,
-        12,
-        10,
-        7,
-        2,
-        2
+        32,
+        48,
+        29,
+        38,
+        57,
+        52,
+        46
       ],
       "source_breakdown": {
         "retail": 2,
@@ -787,12 +831,12 @@
       "today_count": 2,
       "avg_7d": 2.0,
       "sparkline": [
-        1,
         2,
         5,
         2,
         2,
         3,
+        2,
         2
       ],
       "source_breakdown": {
@@ -809,7 +853,7 @@
       "today_count": 1,
       "avg_7d": 1.0,
       "sparkline": [
-        0,
+        1,
         1,
         1,
         1,
@@ -823,6 +867,28 @@
       }
     },
     {
+      "keyword": "cutout",
+      "flag": "Staple",
+      "trend_pct": 0.0,
+      "sentiment_score": 0.004,
+      "composite_score": 0.0,
+      "today_count": 1,
+      "avg_7d": 0.0,
+      "sparkline": [
+        13,
+        9,
+        11,
+        14,
+        26,
+        22,
+        14
+      ],
+      "source_breakdown": {
+        "retail": 1,
+        "media": 0
+      }
+    },
+    {
       "keyword": "preppy",
       "flag": "Staple",
       "trend_pct": 0.0,
@@ -831,13 +897,13 @@
       "today_count": 1,
       "avg_7d": 1.0,
       "sparkline": [
-        4,
         5,
         1,
         1,
         1,
         1,
-        5
+        5,
+        1
       ],
       "source_breakdown": {
         "retail": 0,
@@ -865,151 +931,194 @@
         "retail": 0,
         "media": 1
       }
+    },
+    {
+      "keyword": "corset",
+      "flag": "Staple",
+      "trend_pct": 0.0,
+      "sentiment_score": 0.004,
+      "composite_score": 0.0,
+      "today_count": 1,
+      "avg_7d": 1.0,
+      "sparkline": [
+        1,
+        1,
+        1,
+        4,
+        4,
+        16,
+        2
+      ],
+      "source_breakdown": {
+        "retail": 1,
+        "media": 0
+      }
     }
   ],
   "competitor_map": [
     {
       "keyword": "slim fit",
       "flag": "Niche",
-      "saturation_score": 52,
-      "trend_pct": 49.0,
+      "saturation_score": 44,
+      "trend_pct": 12.8,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 34.9,
+      "avg_7d": 39.0,
       "sparkline": [
-        19,
         32,
         48,
         29,
         38,
         57,
-        52
+        52,
+        46
       ],
       "site_breakdown": {
-        "fondmart": 52
+        "fondmart": 44
       }
     },
     {
-      "keyword": "cutout",
+      "keyword": "retro",
       "flag": "Niche",
-      "saturation_score": 22,
-      "trend_pct": 67.9,
+      "saturation_score": 30,
+      "trend_pct": 61.3,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 13.1,
+      "avg_7d": 18.6,
       "sparkline": [
-        8,
-        13,
+        34,
+        35,
+        30,
+        12,
         9,
-        11,
-        14,
-        26,
-        22
+        19,
+        36
       ],
       "site_breakdown": {
-        "fondmart": 22
+        "fondmart": 30
       }
     },
     {
       "keyword": "cardigan",
       "flag": "Niche",
-      "saturation_score": 20,
-      "trend_pct": -27.0,
+      "saturation_score": 23,
+      "trend_pct": -11.9,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 27.4,
+      "avg_7d": 26.1,
       "sparkline": [
-        46,
         46,
         43,
         61,
         37,
         51,
-        43
+        43,
+        46
       ],
       "site_breakdown": {
-        "fondmart": 20
+        "fondmart": 23
       }
     },
     {
       "keyword": "patchwork",
       "flag": "Niche",
-      "saturation_score": 16,
-      "trend_pct": -8.0,
+      "saturation_score": 19,
+      "trend_pct": 15.9,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 17.4,
+      "avg_7d": 16.4,
       "sparkline": [
-        21,
         16,
         16,
         20,
         13,
         21,
-        20
+        20,
+        19
       ],
       "site_breakdown": {
-        "fondmart": 16
+        "fondmart": 19
       }
     },
     {
-      "keyword": "corset",
+      "keyword": "wide leg",
       "flag": "Niche",
-      "saturation_score": 16,
-      "trend_pct": 566.7,
+      "saturation_score": 18,
+      "trend_pct": 42.9,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 2.4,
+      "avg_7d": 12.6,
       "sparkline": [
-        2,
-        1,
-        1,
-        1,
-        4,
-        4,
-        16
+        17,
+        15,
+        20,
+        18,
+        14,
+        9,
+        22
       ],
       "site_breakdown": {
-        "fondmart": 16
+        "fondmart": 18
       }
     },
     {
-      "keyword": "crop",
+      "keyword": "vest",
       "flag": "Niche",
       "saturation_score": 14,
-      "trend_pct": 100.0,
+      "trend_pct": 40.0,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 7.0,
+      "avg_7d": 10.0,
       "sparkline": [
-        82,
-        251,
-        274,
-        247,
-        232,
-        241,
-        244
+        31,
+        33,
+        25,
+        7,
+        13,
+        13,
+        28
       ],
       "site_breakdown": {
         "fondmart": 14
       }
     },
     {
-      "keyword": "retro",
+      "keyword": "crop",
       "flag": "Niche",
-      "saturation_score": 13,
-      "trend_pct": -36.9,
+      "saturation_score": 14,
+      "trend_pct": 66.7,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 20.6,
+      "avg_7d": 8.4,
       "sparkline": [
-        31,
-        34,
-        35,
-        30,
-        12,
+        251,
+        274,
+        247,
+        232,
+        241,
+        244,
+        241
+      ],
+      "site_breakdown": {
+        "fondmart": 14
+      }
+    },
+    {
+      "keyword": "cutout",
+      "flag": "Niche",
+      "saturation_score": 13,
+      "trend_pct": -11.6,
+      "site_count": 1,
+      "total_suppliers": 9,
+      "avg_7d": 14.7,
+      "sparkline": [
+        13,
         9,
-        19
+        11,
+        14,
+        26,
+        22,
+        14
       ],
       "site_breakdown": {
         "fondmart": 13
@@ -1018,145 +1127,61 @@
     {
       "keyword": "pleated",
       "flag": "Niche",
-      "saturation_score": 13,
-      "trend_pct": -24.0,
+      "saturation_score": 11,
+      "trend_pct": -31.2,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 17.1,
+      "avg_7d": 16.0,
       "sparkline": [
-        18,
         31,
         19,
         14,
         6,
         13,
-        13
+        13,
+        11
       ],
       "site_breakdown": {
-        "fondmart": 13
+        "fondmart": 11
       }
     },
     {
       "keyword": "halter",
       "flag": "Niche",
       "saturation_score": 9,
-      "trend_pct": -7.2,
+      "trend_pct": -13.5,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 9.7,
+      "avg_7d": 10.4,
       "sparkline": [
-        12,
         17,
         12,
         11,
         9,
         11,
-        10
+        10,
+        18
       ],
       "site_breakdown": {
         "fondmart": 9
       }
     },
     {
-      "keyword": "floral",
-      "flag": "Niche",
-      "saturation_score": 8,
-      "trend_pct": -16.7,
-      "site_count": 1,
-      "total_suppliers": 9,
-      "avg_7d": 9.6,
-      "sparkline": [
-        8,
-        11,
-        8,
-        22,
-        18,
-        11,
-        11
-      ],
-      "site_breakdown": {
-        "fondmart": 8
-      }
-    },
-    {
       "keyword": "stripe",
       "flag": "Niche",
-      "saturation_score": 8,
-      "trend_pct": 11.1,
+      "saturation_score": 6,
+      "trend_pct": -17.8,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 7.2,
+      "avg_7d": 7.3,
       "sparkline": [
-        12,
         15,
         27,
         32,
         8,
         17,
-        22
-      ],
-      "site_breakdown": {
-        "fondmart": 8
-      }
-    },
-    {
-      "keyword": "wide leg",
-      "flag": "Niche",
-      "saturation_score": 6,
-      "trend_pct": -59.7,
-      "site_count": 1,
-      "total_suppliers": 9,
-      "avg_7d": 14.9,
-      "sparkline": [
-        14,
-        17,
-        15,
-        20,
-        18,
-        14,
-        9
-      ],
-      "site_breakdown": {
-        "fondmart": 6
-      }
-    },
-    {
-      "keyword": "midi",
-      "flag": "Niche",
-      "saturation_score": 6,
-      "trend_pct": 57.9,
-      "site_count": 1,
-      "total_suppliers": 9,
-      "avg_7d": 3.8,
-      "sparkline": [
-        18,
-        12,
-        3,
-        9,
-        9,
-        9,
-        13
-      ],
-      "site_breakdown": {
-        "fondmart": 6
-      }
-    },
-    {
-      "keyword": "maxi",
-      "flag": "Niche",
-      "saturation_score": 6,
-      "trend_pct": -43.4,
-      "site_count": 1,
-      "total_suppliers": 9,
-      "avg_7d": 10.6,
-      "sparkline": [
-        16,
-        11,
-        10,
-        21,
-        41,
-        33,
-        26
+        22,
+        15
       ],
       "site_breakdown": {
         "fondmart": 6
@@ -1171,34 +1196,13 @@
       "total_suppliers": 9,
       "avg_7d": 5.0,
       "sparkline": [
-        12,
         11,
         11,
         11,
         6,
         11,
+        11,
         11
-      ],
-      "site_breakdown": {
-        "fondmart": 5
-      }
-    },
-    {
-      "keyword": "tube top",
-      "flag": "Niche",
-      "saturation_score": 5,
-      "trend_pct": 25.0,
-      "site_count": 1,
-      "total_suppliers": 9,
-      "avg_7d": 4.0,
-      "sparkline": [
-        8,
-        8,
-        3,
-        0,
-        0,
-        5,
-        5
       ],
       "site_breakdown": {
         "fondmart": 5
@@ -1213,55 +1217,13 @@
       "total_suppliers": 9,
       "avg_7d": 4.0,
       "sparkline": [
-        14,
         13,
         12,
         12,
         8,
         13,
-        13
-      ],
-      "site_breakdown": {
-        "fondmart": 4
-      }
-    },
-    {
-      "keyword": "asymmetric",
-      "flag": "Niche",
-      "saturation_score": 4,
-      "trend_pct": -39.4,
-      "site_count": 1,
-      "total_suppliers": 9,
-      "avg_7d": 6.6,
-      "sparkline": [
-        14,
-        5,
-        5,
-        10,
-        7,
-        8,
-        4
-      ],
-      "site_breakdown": {
-        "fondmart": 4
-      }
-    },
-    {
-      "keyword": "preppy",
-      "flag": "Niche",
-      "saturation_score": 4,
-      "trend_pct": 0.0,
-      "site_count": 1,
-      "total_suppliers": 9,
-      "avg_7d": 4.0,
-      "sparkline": [
-        4,
-        5,
-        1,
-        1,
-        1,
-        1,
-        5
+        13,
+        10
       ],
       "site_breakdown": {
         "fondmart": 4
@@ -1276,16 +1238,79 @@
       "total_suppliers": 9,
       "avg_7d": 3.6,
       "sparkline": [
-        8,
         3,
         6,
         6,
         3,
+        6,
         6,
         6
       ],
       "site_breakdown": {
         "fondmart": 4
+      }
+    },
+    {
+      "keyword": "blazer",
+      "flag": "Niche",
+      "saturation_score": 4,
+      "trend_pct": -34.4,
+      "site_count": 1,
+      "total_suppliers": 9,
+      "avg_7d": 6.1,
+      "sparkline": [
+        14,
+        20,
+        5,
+        10,
+        9,
+        6,
+        7
+      ],
+      "site_breakdown": {
+        "fondmart": 4
+      }
+    },
+    {
+      "keyword": "maxi",
+      "flag": "Niche",
+      "saturation_score": 4,
+      "trend_pct": -64.3,
+      "site_count": 1,
+      "total_suppliers": 9,
+      "avg_7d": 11.2,
+      "sparkline": [
+        11,
+        10,
+        21,
+        41,
+        33,
+        26,
+        24
+      ],
+      "site_breakdown": {
+        "fondmart": 4
+      }
+    },
+    {
+      "keyword": "tube top",
+      "flag": "Niche",
+      "saturation_score": 3,
+      "trend_pct": -30.2,
+      "site_count": 1,
+      "total_suppliers": 9,
+      "avg_7d": 4.3,
+      "sparkline": [
+        8,
+        3,
+        0,
+        0,
+        5,
+        5,
+        3
+      ],
+      "site_breakdown": {
+        "fondmart": 3
       }
     },
     {
@@ -1297,37 +1322,58 @@
       "total_suppliers": 9,
       "avg_7d": 3.4,
       "sparkline": [
-        29,
         107,
         92,
         93,
         94,
         97,
-        100
+        100,
+        102
       ],
       "site_breakdown": {
         "fondmart": 3
       }
     },
     {
-      "keyword": "vest",
+      "keyword": "asymmetric",
       "flag": "Niche",
-      "saturation_score": 2,
-      "trend_pct": -80.0,
+      "saturation_score": 1,
+      "trend_pct": -84.8,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 10.0,
+      "avg_7d": 6.6,
       "sparkline": [
-        18,
-        31,
-        33,
-        25,
+        5,
+        5,
+        10,
         7,
-        13,
-        13
+        8,
+        4,
+        2
       ],
       "site_breakdown": {
-        "fondmart": 2
+        "fondmart": 1
+      }
+    },
+    {
+      "keyword": "boho",
+      "flag": "Niche",
+      "saturation_score": 1,
+      "trend_pct": 0.0,
+      "site_count": 1,
+      "total_suppliers": 9,
+      "avg_7d": 0.0,
+      "sparkline": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "site_breakdown": {
+        "fondmart": 1
       }
     },
     {
@@ -1339,34 +1385,34 @@
       "total_suppliers": 9,
       "avg_7d": 1.0,
       "sparkline": [
-        1,
         2,
         1,
         4,
         1,
         4,
-        4
+        4,
+        5
       ],
       "site_breakdown": {
         "fondmart": 1
       }
     },
     {
-      "keyword": "blazer",
+      "keyword": "corset",
       "flag": "Niche",
       "saturation_score": 1,
-      "trend_pct": -83.6,
+      "trend_pct": -75.0,
       "site_count": 1,
       "total_suppliers": 9,
-      "avg_7d": 6.1,
+      "avg_7d": 4.0,
       "sparkline": [
-        5,
-        14,
-        20,
-        5,
-        10,
-        9,
-        6
+        1,
+        1,
+        1,
+        4,
+        4,
+        16,
+        2
       ],
       "site_breakdown": {
         "fondmart": 1
@@ -1375,255 +1421,115 @@
   ],
   "materials": [
     {
-      "material": "satin",
+      "material": "denim",
       "flag": "Rising",
-      "trend_pct": 50.4,
-      "today_count": 34,
-      "avg_7d": 22.6,
-      "price_tier": "premium",
-      "price_score": 2,
-      "quality_signals": [
-        "thin",
-        "eco",
-        "knitted"
-      ],
-      "sparkline": [
-        31,
-        22,
-        18,
-        24,
-        24,
-        25,
-        34
-      ],
-      "source_breakdown": {
-        "dropship": 18,
-        "media": 8,
-        "retail": 8
-      }
-    },
-    {
-      "material": "cotton",
-      "flag": "Rising",
-      "trend_pct": 36.2,
-      "today_count": 41,
-      "avg_7d": 30.1,
+      "trend_pct": 66.7,
+      "today_count": 11,
+      "avg_7d": 6.6,
       "price_tier": "mid",
       "price_score": 1,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        33,
-        24,
-        26,
-        23,
-        39,
-        42,
-        41
-      ],
-      "source_breakdown": {
-        "dropship": 19,
-        "media": 2,
-        "retail": 20
-      }
-    },
-    {
-      "material": "viscose",
-      "flag": "Rising",
-      "trend_pct": 33.3,
-      "today_count": 4,
-      "avg_7d": 3.0,
-      "price_tier": "mid",
-      "price_score": 1,
-      "quality_signals": [
-        "thin",
-        "eco",
-        "knitted"
-      ],
-      "sparkline": [
-        0,
-        0,
-        1,
-        0,
-        4,
-        4,
-        4
-      ],
-      "source_breakdown": {
-        "dropship": 0,
-        "media": 0,
-        "retail": 4
-      }
-    },
-    {
-      "material": "suede",
-      "flag": "Rising",
-      "trend_pct": 25.0,
-      "today_count": 15,
-      "avg_7d": 12.0,
-      "price_tier": "premium",
-      "price_score": 2,
-      "quality_signals": [
-        "thin",
-        "eco",
-        "knitted"
-      ],
-      "sparkline": [
+        5,
+        5,
+        11,
+        8,
         7,
-        13,
-        16,
-        15,
-        15,
-        15,
-        15
+        6,
+        11
       ],
       "source_breakdown": {
-        "dropship": 0,
-        "media": 14,
-        "retail": 1
+        "dropship": 4,
+        "media": 2,
+        "retail": 5
       }
     },
     {
       "material": "cashmere",
       "flag": "Rising",
-      "trend_pct": 16.5,
-      "today_count": 31,
-      "avg_7d": 26.6,
+      "trend_pct": 25.9,
+      "today_count": 37,
+      "avg_7d": 29.4,
       "price_tier": "premium",
       "price_score": 2,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        14,
         37,
         31,
         31,
         31,
         31,
-        31
+        31,
+        37
       ],
       "source_breakdown": {
         "dropship": 0,
         "media": 31,
-        "retail": 0
+        "retail": 6
+      }
+    },
+    {
+      "material": "wool",
+      "flag": "Staple",
+      "trend_pct": 9.9,
+      "today_count": 62,
+      "avg_7d": 56.4,
+      "price_tier": "premium",
+      "price_score": 2,
+      "quality_signals": [
+        "thin",
+        "eco",
+        "quick dry"
+      ],
+      "sparkline": [
+        56,
+        54,
+        61,
+        54,
+        64,
+        59,
+        62
+      ],
+      "source_breakdown": {
+        "dropship": 48,
+        "media": 10,
+        "retail": 4
       }
     },
     {
       "material": "nylon",
       "flag": "Staple",
-      "trend_pct": 11.1,
+      "trend_pct": 3.4,
       "today_count": 9,
-      "avg_7d": 8.1,
+      "avg_7d": 8.7,
       "price_tier": "budget",
       "price_score": 0,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        5,
         9,
         9,
         9,
         9,
         11,
+        9,
         9
       ],
       "source_breakdown": {
         "dropship": 0,
         "media": 9,
         "retail": 0
-      }
-    },
-    {
-      "material": "wool",
-      "flag": "Staple",
-      "trend_pct": 7.3,
-      "today_count": 59,
-      "avg_7d": 55.0,
-      "price_tier": "premium",
-      "price_score": 2,
-      "quality_signals": [
-        "thin",
-        "eco",
-        "knitted"
-      ],
-      "sparkline": [
-        47,
-        56,
-        54,
-        61,
-        54,
-        64,
-        59
-      ],
-      "source_breakdown": {
-        "dropship": 45,
-        "media": 10,
-        "retail": 4
-      }
-    },
-    {
-      "material": "fleece",
-      "flag": "Staple",
-      "trend_pct": 7.1,
-      "today_count": 6,
-      "avg_7d": 5.6,
-      "price_tier": "mid",
-      "price_score": 1,
-      "quality_signals": [
-        "thin",
-        "eco",
-        "knitted"
-      ],
-      "sparkline": [
-        3,
-        7,
-        7,
-        5,
-        11,
-        5,
-        6
-      ],
-      "source_breakdown": {
-        "dropship": 0,
-        "media": 4,
-        "retail": 2
-      }
-    },
-    {
-      "material": "tweed",
-      "flag": "Staple",
-      "trend_pct": 0.0,
-      "today_count": 4,
-      "avg_7d": 4.0,
-      "price_tier": "premium",
-      "price_score": 2,
-      "quality_signals": [
-        "thin",
-        "eco",
-        "knitted"
-      ],
-      "sparkline": [
-        0,
-        0,
-        0,
-        0,
-        4,
-        4,
-        4
-      ],
-      "source_breakdown": {
-        "dropship": 0,
-        "media": 0,
-        "retail": 4
       }
     },
     {
@@ -1637,10 +1543,10 @@
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        0,
+        4,
         4,
         4,
         4,
@@ -1665,10 +1571,10 @@
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        0,
+        2,
         2,
         2,
         2,
@@ -1683,283 +1589,311 @@
       }
     },
     {
-      "material": "silk",
+      "material": "fleece",
       "flag": "Staple",
-      "trend_pct": -0.9,
-      "today_count": 11,
-      "avg_7d": 11.1,
+      "trend_pct": -4.8,
+      "today_count": 6,
+      "avg_7d": 6.3,
+      "price_tier": "mid",
+      "price_score": 1,
+      "quality_signals": [
+        "thin",
+        "eco",
+        "quick dry"
+      ],
+      "sparkline": [
+        7,
+        7,
+        5,
+        11,
+        5,
+        6,
+        6
+      ],
+      "source_breakdown": {
+        "dropship": 0,
+        "media": 4,
+        "retail": 2
+      }
+    },
+    {
+      "material": "suede",
+      "flag": "Staple",
+      "trend_pct": -5.1,
+      "today_count": 13,
+      "avg_7d": 13.7,
       "price_tier": "premium",
       "price_score": 2,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
+        13,
+        16,
         15,
         15,
-        5,
-        9,
-        12,
-        12,
-        11
-      ],
-      "source_breakdown": {
-        "dropship": 4,
-        "media": 5,
-        "retail": 2
-      }
-    },
-    {
-      "material": "jersey",
-      "flag": "Staple",
-      "trend_pct": -3.2,
-      "today_count": 12,
-      "avg_7d": 12.4,
-      "price_tier": "mid",
-      "price_score": 1,
-      "quality_signals": [
-        "thin",
-        "eco",
-        "knitted"
-      ],
-      "sparkline": [
-        31,
-        32,
-        4,
-        4,
-        6,
-        9,
-        12
+        15,
+        15,
+        13
       ],
       "source_breakdown": {
         "dropship": 0,
-        "media": 0,
-        "retail": 12
+        "media": 12,
+        "retail": 1
       }
     },
     {
-      "material": "knit",
+      "material": "linen",
       "flag": "Staple",
-      "trend_pct": -11.1,
-      "today_count": 48,
-      "avg_7d": 54.0,
+      "trend_pct": -13.0,
+      "today_count": 2,
+      "avg_7d": 2.3,
       "price_tier": "mid",
       "price_score": 1,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        50,
-        75,
-        49,
-        73,
-        50,
-        51,
-        48
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
       ],
       "source_breakdown": {
-        "dropship": 14,
-        "media": 17,
-        "retail": 17
+        "dropship": 0,
+        "media": 2,
+        "retail": 0
+      }
+    },
+    {
+      "material": "satin",
+      "flag": "Fading",
+      "trend_pct": -17.3,
+      "today_count": 21,
+      "avg_7d": 25.4,
+      "price_tier": "premium",
+      "price_score": 2,
+      "quality_signals": [
+        "thin",
+        "eco",
+        "quick dry"
+      ],
+      "sparkline": [
+        22,
+        18,
+        24,
+        24,
+        25,
+        34,
+        21
+      ],
+      "source_breakdown": {
+        "dropship": 4,
+        "media": 9,
+        "retail": 8
       }
     },
     {
       "material": "mesh",
-      "flag": "Staple",
-      "trend_pct": -14.6,
-      "today_count": 14,
-      "avg_7d": 16.4,
+      "flag": "Fading",
+      "trend_pct": -18.2,
+      "today_count": 13,
+      "avg_7d": 15.9,
       "price_tier": "budget",
       "price_score": 0,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        24,
         22,
         9,
         11,
         12,
         19,
-        14
+        14,
+        13
       ],
       "source_breakdown": {
-        "dropship": 11,
+        "dropship": 6,
         "media": 3,
+        "retail": 4
+      }
+    },
+    {
+      "material": "silk",
+      "flag": "Fading",
+      "trend_pct": -20.4,
+      "today_count": 9,
+      "avg_7d": 11.3,
+      "price_tier": "premium",
+      "price_score": 2,
+      "quality_signals": [
+        "thin",
+        "eco",
+        "quick dry"
+      ],
+      "sparkline": [
+        15,
+        5,
+        9,
+        12,
+        12,
+        11,
+        9
+      ],
+      "source_breakdown": {
+        "dropship": 4,
+        "media": 5,
         "retail": 0
       }
     },
     {
       "material": "leather",
       "flag": "Fading",
-      "trend_pct": -15.8,
-      "today_count": 41,
-      "avg_7d": 48.7,
+      "trend_pct": -21.2,
+      "today_count": 36,
+      "avg_7d": 45.7,
       "price_tier": "premium",
       "price_score": 2,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        31,
         53,
         58,
         63,
         35,
         39,
-        41
+        41,
+        36
       ],
       "source_breakdown": {
-        "dropship": 18,
-        "media": 18,
-        "retail": 5
+        "dropship": 9,
+        "media": 19,
+        "retail": 8
       }
     },
     {
-      "material": "linen",
+      "material": "cotton",
       "flag": "Fading",
-      "trend_pct": -23.1,
-      "today_count": 2,
-      "avg_7d": 2.6,
+      "trend_pct": -23.3,
+      "today_count": 25,
+      "avg_7d": 32.6,
       "price_tier": "mid",
       "price_score": 1,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        4,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2
+        24,
+        26,
+        23,
+        39,
+        42,
+        41,
+        25
       ],
       "source_breakdown": {
-        "dropship": 0,
-        "media": 2,
-        "retail": 0
-      }
-    },
-    {
-      "material": "denim",
-      "flag": "Fading",
-      "trend_pct": -25.0,
-      "today_count": 6,
-      "avg_7d": 8.0,
-      "price_tier": "mid",
-      "price_score": 1,
-      "quality_signals": [
-        "thin",
-        "eco",
-        "knitted"
-      ],
-      "sparkline": [
-        4,
-        5,
-        5,
-        11,
-        8,
-        7,
-        6
-      ],
-      "source_breakdown": {
-        "dropship": 0,
+        "dropship": 19,
         "media": 2,
         "retail": 4
       }
     },
     {
-      "material": "faux leather",
+      "material": "knit",
       "flag": "Fading",
-      "trend_pct": -36.4,
-      "today_count": 7,
-      "avg_7d": 11.0,
+      "trend_pct": -25.8,
+      "today_count": 42,
+      "avg_7d": 56.6,
       "price_tier": "mid",
       "price_score": 1,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        9,
-        14,
-        12,
-        12,
-        4,
-        8,
-        7
+        75,
+        49,
+        73,
+        50,
+        51,
+        48,
+        42
       ],
       "source_breakdown": {
-        "dropship": 7,
-        "media": 0,
-        "retail": 0
-      }
-    },
-    {
-      "material": "modal",
-      "flag": "Fading",
-      "trend_pct": -50.0,
-      "today_count": 1,
-      "avg_7d": 2.0,
-      "price_tier": "mid",
-      "price_score": 1,
-      "quality_signals": [
-        "thin",
-        "eco",
-        "knitted"
-      ],
-      "sparkline": [
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "source_breakdown": {
-        "dropship": 0,
-        "media": 0,
-        "retail": 1
+        "dropship": 16,
+        "media": 17,
+        "retail": 9
       }
     },
     {
       "material": "velvet",
       "flag": "Fading",
-      "trend_pct": -64.3,
+      "trend_pct": -50.0,
       "today_count": 2,
-      "avg_7d": 5.6,
+      "avg_7d": 4.0,
       "price_tier": "premium",
       "price_score": 2,
       "quality_signals": [
         "thin",
         "eco",
-        "knitted"
+        "quick dry"
       ],
       "sparkline": [
-        13,
         4,
         2,
         2,
         4,
         1,
+        2,
         2
       ],
       "source_breakdown": {
         "dropship": 0,
+        "media": 1,
+        "retail": 1
+      }
+    },
+    {
+      "material": "faux leather",
+      "flag": "Fading",
+      "trend_pct": -57.4,
+      "today_count": 4,
+      "avg_7d": 9.4,
+      "price_tier": "mid",
+      "price_score": 1,
+      "quality_signals": [
+        "thin",
+        "eco",
+        "quick dry"
+      ],
+      "sparkline": [
+        14,
+        12,
+        12,
+        4,
+        8,
+        7,
+        4
+      ],
+      "source_breakdown": {
+        "dropship": 3,
         "media": 0,
-        "retail": 2
+        "retail": 1
       }
     }
   ]
